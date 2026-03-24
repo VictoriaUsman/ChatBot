@@ -1,0 +1,15 @@
+{
+  "text": "I’m having some trouble right now. Please try again, give us a call at +1-800-000-0000, or send us a message at romtech.com/contact/.",
+  "actions": [
+    {
+      "type": "link",
+      "label": "Contact ROMTech",
+      "url": "https://romtech.com/contact/"
+    },
+    {
+      "type": "phone",
+      "label": "Call ROMTech",
+      "value": "+1-800-000-0000"
+    }
+  ]
+}

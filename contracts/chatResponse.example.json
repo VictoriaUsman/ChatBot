@@ -1,0 +1,15 @@
+{
+  "text": "You can contact ROMTech through our contact page or by phone.",
+  "actions": [
+    {
+      "type": "link",
+      "label": "Contact ROMTech",
+      "url": "https://romtech.com/contact/"
+    },
+    {
+      "type": "phone",
+      "label": "Call ROMTech",
+      "value": "+1-800-000-0000"
+    }
+  ]
+}

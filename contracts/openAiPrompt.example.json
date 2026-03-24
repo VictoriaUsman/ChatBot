@@ -1,0 +1,20 @@
+{
+  "systemInstructions": "You are the ROMTech website assistant. Answer only from approved ROMTech content.",
+  "recentMessages": [
+    {
+      "role": "assistant",
+      "text": "Hi, how can I help you today?"
+    },
+    {
+      "role": "user",
+      "text": "How do I contact ROMTech?"
+    }
+  ],
+  "currentMessage": "How do I contact ROMTech?",
+  "retrievedContext": [
+    {
+      "text": "Contact ROMTech through the contact page or call the support line.",
+      "sourceTitle": "Contact Page"
+    }
+  ]
+}

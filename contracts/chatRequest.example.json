@@ -1,0 +1,18 @@
+{
+  "conversationId": "conv_12345",
+  "currentMessage": "How do I contact ROMTech?",
+  "messages": [
+    {
+      "role": "assistant",
+      "text": "Hi, how can I help you today?"
+    },
+    {
+      "role": "user",
+      "text": "How do I contact ROMTech?"
+    }
+  ],
+  "pageContext": {
+    "url": "https://romtech.com/",
+    "section": "home"
+  }
+}
